@@ -1,0 +1,97 @@
+{
+    "_info": {
+        "region": "ap-south-1 (Asia Pacific - Mumbai)",
+        "currency": "USD",
+        "pricing_model": "On-Demand",
+        "last_updated": "2025",
+        "note": "Prices are per unit as described. Mumbai is ~15-20% higher than us-east-1."
+    },
+
+    "ec2": {
+        "comment": "Price per hour (On-Demand, Linux)",
+        "t2.micro":   0.0124,
+        "t2.small":   0.0248,
+        "t2.medium":  0.0496,
+        "t2.large":   0.0992,
+        "t3.micro":   0.0112,
+        "t3.small":   0.0224,
+        "t3.medium":  0.0448,
+        "t3.large":   0.0896
+    },
+
+    "s3": {
+        "comment": "Price per GB per month",
+        "standard":         0.025,
+        "infrequent":       0.0138,
+        "glacier":          0.005
+    },
+
+    "rds": {
+        "comment": "Price per hour (On-Demand, MySQL/PostgreSQL, Single-AZ)",
+        "db.t3.micro":      0.022,
+        "db.t3.small":      0.044,
+        "db.t3.medium":     0.088,
+        "db.t3.large":      0.176,
+        "db.t2.micro":      0.026,
+        "db.t2.small":      0.051,
+        "db.t2.medium":     0.102
+    },
+
+    "lambda": {
+        "comment": "Requests: price per 1 million. Duration: price per GB-second",
+        "price_per_million_requests":   0.20,
+        "price_per_gb_second":          0.0000166667
+    },
+
+    "cloudfront": {
+        "comment": "Price per GB transferred out to India users",
+        "price_per_gb_india":           0.0114
+    },
+
+    "route53": {
+        "comment": "Hosted zone: per zone/month. Queries: per million DNS queries",
+        "price_per_hosted_zone":        0.50,
+        "price_per_million_queries":    0.40
+    },
+
+    "dynamodb": {
+        "comment": "On-demand mode. Per million request units + per GB storage",
+        "price_per_million_reads":      0.2844,
+        "price_per_million_writes":     1.4228,
+        "price_per_gb_storage":         0.2844
+    },
+
+    "apigateway": {
+        "comment": "REST API. Price per million API calls",
+        "price_per_million_calls":      4.25
+    },
+
+    "eks": {
+        "comment": "Price per cluster per hour (control plane only)",
+        "price_per_cluster_hour":       0.10
+    },
+
+    "elb": {
+        "comment": "ALB: per hour + per LCU per hour",
+        "price_per_hour":               0.008,
+        "price_per_lcu_hour":           0.008
+    },
+
+    "natgateway": {
+        "comment": "Per hour + per GB data processed",
+        "price_per_hour":               0.048,
+        "price_per_gb":                 0.048
+    },
+
+    "vpcendpoint": {
+        "comment": "Interface endpoint: per hour + per GB data processed",
+        "price_per_hour":               0.013,
+        "price_per_gb":                 0.013
+    },
+
+    "vpnconnection": {
+        "comment": "Site-to-Site VPN: per hour + per GB data transferred",
+        "price_per_hour":               0.05,
+        "price_per_gb":                 0.09
+    }
+}
